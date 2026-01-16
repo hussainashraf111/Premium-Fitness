@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    
+</head>
+<style>
+.faq {
+  width: 80%;
+  margin: 10px auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.question {
+  font-weight: bold;
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* Smooth slide */
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, padding 0.5s ease;
+  padding: 0 10px;
+  color: #555;
+}
+
+/* JS ke liye open class */
+.answer.open {
+  max-height: 200px; /* ya jitna bhi content height ho, thoda bada rakho */
+  padding: 10px;
+}
+
+
+</style>
+<body>
+    <div class="faq">
+  <div class="question">What is Premium Fitness?</div>
+  <div class="answer">Premium Fitness is a modern gym & fitness center.</div>
+</div>
+
+<div class="faq">
+  <div class="question">Do you offer personal training?</div>
+  <div class="answer">Yes, we provide certified personal trainers.</div>
+</div>
+
+<div class="faq">
+  <div class="question">What are your timings?</div>
+  <div class="answer">We are open from 6 AM to 11 PM.</div>
+</div>
+<script>
+const questions = document.querySelectorAll('.question');
+
+questions.forEach(q => {
+  q.addEventListener('click', () => {
+    const answer = q.nextElementSibling;
+    answer.classList.toggle('open'); // simple toggle
+  });
+});
+</script>
+
+
+                                      <!--footer-->
+  <footer class="pro-footer">
+  <div class="footer-wrap">
+    
+    <div class="footer-col">
+      <h3>Premium Fitness Gym</h3>
+      <p>
+        A modern fitness destination focused on strength, health, 
+        and long-term lifestyle transformation.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Programs</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <p>📍 Main Boulevard, City</p>
+      <p>📞 +92 300 1234567</p>
+      <p>✉ info@premiumfitness.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Premium Fitness Gym. All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+</html>
